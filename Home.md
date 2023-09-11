@@ -1,17 +1,24 @@
 ## Velkommen til altinn-authentication-frontend prosjektet.
 
-Vi ønsker her i første omgang å bygge en frontend for autentisering<br>
-på samme lest som [accessManagementFrontend.](https://github.com/Altinn/altinn-access-management-frontend)<br>
+Vi ønsker her i første omgang å bygge en frontend for autentisering backend,<br>
+på samme lest som [accessManagementFrontend](https://github.com/Altinn/altinn-access-management-frontend),<br>
 og gjenbruke en del funksjonalitet derifra.
 
-[Første skisse til plan (issue 1)](https://github.com/Altinn/altinn-authentication-frontend/issues/1)<br>
+[Første skisse til plan (issue 1)](https://github.com/Altinn/altinn-authentication-frontend/issues/1): å bygge en React skjellapp.<br>
 
 Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen ulik type informasjon, <br>
-gammel og ny.
+gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 11.09.23: <br>
+
+> "Behov for en løsning som gjør det mulig å opprette en "bruker" som gjør det mulig å [sic] <br>
+Brukeren skal rendyrkes for bruk mot aPI (Maskin-maskin) <br>
+og skal ikke være mulig å logge på med via portal.<br>
+Denne er noe uklar foreløpig da det ikke er 100% avklart hvor ting skal løse."
+<br>
+
 
 ### Brukerbehov
 En hovedutfordring er å gjøre tilgang så enkel og innbydende at kunder (av e.g. Visma) ikke faller av.<br>
-Dette har vært et alvorlig problem i Altinn2.
+Dette har vært et problem i Altinn2.
 
 For å forstå problemet bør vi studere hvordan prosedyren gjøres idag i Altinn2. 
 
