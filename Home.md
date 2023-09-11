@@ -1,7 +1,7 @@
 ## Velkommen til altinn-authentication-frontend prosjektet.
 
 Vi ønsker her i første omgang å bygge en frontend for autentisering backend,<br>
-på samme lest som [accessManagementFrontend](https://github.com/Altinn/altinn-access-management-frontend),<br>
+på samme lest som [altinn-access-management-frontend](https://github.com/Altinn/altinn-access-management-frontend),<br>
 og gjenbruke en del funksjonalitet derifra.
 
 [Første skisse til plan (issue 1)](https://github.com/Altinn/altinn-authentication-frontend/issues/1): å bygge en React skjellapp.<br>
