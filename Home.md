@@ -13,3 +13,10 @@ Vi kunne også trenge intervjuer av brukere. Og gjerne eldre dokumentasjon på p
 
 Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen ulik type informasjon, <br>
 gammel og ny.
+
+Her er noen relevante linker:<br>
+[Flytte Virksomhetsbruker (issue 221)](https://github.com/Altinn/altinn-authentication/issues/221)<br>
+
+[Hva er Virksomhetsbruker (i Altinn2 Docs)](https://altinn.github.io/docs/api/rest/kom-i-gang/virksomhetsbrukere/)<br>
+
+[Hva er Virksomhetsbruker i Altinn3 (nevnt, ikke definert Altinn3 Docs)](https://docs.altinn.studio/authorization/modules/accessgroups/type-accessgroups/versjon-2/integrasjon/)<br>
