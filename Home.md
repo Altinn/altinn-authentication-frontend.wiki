@@ -26,14 +26,14 @@ Vi kunne også trenge intervjuer av brukere. Og gjerne eldre dokumentasjon på p
 
 
 ## Her er noen relevante linker:<br>
-[Flytte Virksomhetsbruker (issue 221)](https://github.com/Altinn/altinn-authentication/issues/221)<br>
+[Flytte Virksomhetsbruker (issue 221)](https://github.com/Altinn/altinn-authentication/issues/221):<br>
 "Virksomhetsbruker er en løsning vi fremover ønsker å videreutvikle og rendyrke for maskin-til-maskin kommunikasjon."
 
-[Hva er Virksomhetsbruker (i Altinn2 Docs)](https://altinn.github.io/docs/api/rest/kom-i-gang/virksomhetsbrukere/)<br>
+[Hva er Virksomhetsbruker (i Altinn2 Docs)](https://altinn.github.io/docs/api/rest/kom-i-gang/virksomhetsbrukere/):<br>
 "Virksomhetsbrukere kan benyttes av organisasjoner som ønsker å integrere et fagsystem e.l. mot Altinn <br> 
 uten å måtte bruke en personinnlogging."
 
-[Hva er Virksomhetsbruker i Altinn3 (nevnt, ikke definert Altinn3 Docs)](https://docs.altinn.studio/authorization/modules/accessgroups/type-accessgroups/versjon-2/integrasjon/)<br>
+[Hva er Virksomhetsbruker i Altinn3 (nevnt, ikke definert Altinn3 Docs)](https://docs.altinn.studio/authorization/modules/accessgroups/type-accessgroups/versjon-2/integrasjon/):<br>
 Men issue2 beskriver noe kalt "system user" som muligens er Altinn3 ekvivalenten av virksomhetsbruker:<br>
 [Managing System Users (issue 2)](https://github.com/Altinn/altinn-authentication-frontend/issues/2)<br>
 
