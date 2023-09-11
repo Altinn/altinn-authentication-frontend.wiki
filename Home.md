@@ -10,7 +10,7 @@ Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen
 gammel og ny.
 
 ### Brukerbehov
-En hovedutfordring er å gjøre tilgang så enkel og innbydende at kunder ikke faller av.<br>
+En hovedutfordring er å gjøre tilgang så enkel og innbydende at kunder (av e.g. Visma) ikke faller av.<br>
 Dette har vært et alvorlig problem i Altinn2.
 
 For å forstå problemet bør vi studere hvordan prosedyren gjøres idag i Altinn2. 
@@ -27,3 +27,7 @@ Vi kunne også trenge intervjuer av brukere. Og gjerne eldre dokumentasjon på p
 uten å måtte bruke en personinnlogging."
 
 [Hva er Virksomhetsbruker i Altinn3 (nevnt, ikke definert Altinn3 Docs)](https://docs.altinn.studio/authorization/modules/accessgroups/type-accessgroups/versjon-2/integrasjon/)<br>
+Men issue2 beskriver noe kalt "system user" som muligens er Altinn3 ekvivalenten av virksomhetsbruker:<br>
+[Managing System Users (issue 2)](https://github.com/Altinn/altinn-authentication-frontend/issues/2)<br>
+
+
