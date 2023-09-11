@@ -2,8 +2,14 @@
 
 Vi ønsker her i første omgang å bygge en frontend for autentisering<br>
 på samme lest som [accessManagementFrontend.](https://github.com/Altinn/altinn-access-management-frontend)<br>
-og gjenbruke endel funksjonalitet derifra.
+og gjenbruke en del funksjonalitet derifra.
 
+[Første skisse til plan (issue 1)](https://github.com/Altinn/altinn-authentication-frontend/issues/1)<br>
+
+Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen ulik type informasjon, <br>
+gammel og ny.
+
+### Brukerbehov
 En hovedutfordring er å gjøre tilgang så enkel og innbydende at kunder ikke faller av.<br>
 Dette har vært et alvorlig problem i Altinn2.
 
@@ -11,8 +17,6 @@ For å forstå problemet bør vi studere hvordan prosedyren gjøres idag i Altin
 
 Vi kunne også trenge intervjuer av brukere. Og gjerne eldre dokumentasjon på problemet.
 
-Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen ulik type informasjon, <br>
-gammel og ny.
 
 ## Her er noen relevante linker:<br>
 [Flytte Virksomhetsbruker (issue 221)](https://github.com/Altinn/altinn-authentication/issues/221)<br>
