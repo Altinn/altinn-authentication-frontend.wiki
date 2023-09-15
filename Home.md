@@ -4,6 +4,9 @@ Vi ønsker her i første omgang å bygge en frontend for autentisering backend,<
 på samme lest som [altinn-access-management-frontend](https://github.com/Altinn/altinn-access-management-frontend),<br>
 og gjenbruke en del funksjonalitet derifra.
 
+15.09.23: En skjell-app ligger nå i repo under /frontend/.
+App kan kjøres, men viser så langt bare en feilmeldings-side.
+
 [Første skisse til plan (issue 1)](https://github.com/Altinn/altinn-authentication-frontend/issues/1): å bygge en React skjellapp.<br>
 
 Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen ulik type informasjon, <br>
