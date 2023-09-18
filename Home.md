@@ -17,7 +17,8 @@ Denne er noe uklar foreløpig da det ikke er 100% avklart hvor ting skal løse."
 
 18.09.23: Backend issue 200 : https://github.com/Altinn/altinn-authentication/issues/200
 
-18.09.23: Vi har nå beskrivelse av brukerproblemer, i et Word-dokument fra Straalfors (kommer her).
+18.09.23: Vi har nå beskrivelse av brukerproblemer, i et Word-dokument fra Straalfors (kommer her).<br>
+Tilsvarende problemer er beskrevet fra Visma og Fiken. 
 
 15.09.23: En skjell-app ligger nå i repo under /frontend/.<br>
 App kan kjøres, men viser så langt bare en feilmeldings-side.
