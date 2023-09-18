@@ -26,6 +26,8 @@ App kan kjøres, men viser så langt bare en feilmeldings-side.
 ### Skisse
 [Første skisse til plan (issue 1)](https://github.com/Altinn/altinn-authentication-frontend/issues/1): å bygge en React skjellapp.<br>
 
+Her er en skisse av arkitektur fra Altinn Docs: <br>
+https://[docs.altinn.studio/technology/architecture/components/infrastructure/altinn.infrastructure.drawio.svg](https://docs.altinn.studio/technology/architecture/components/infrastructure/altinn.infrastructure.drawio.svg)
 
 
 ### Brukerbehov
