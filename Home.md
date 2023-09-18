@@ -2,12 +2,7 @@
 
 Vi ønsker her i første omgang å bygge en frontend for autentisering backend,<br>
 på samme lest som [altinn-access-management-frontend](https://github.com/Altinn/altinn-access-management-frontend),<br>
-og gjenbruke en del funksjonalitet derifra.
-
-15.09.23: Oppdatering: En skjell-app ligger nå i repo under /frontend/.<br>
-App kan kjøres, men viser så langt bare en feilmeldings-side.
-
-[Første skisse til plan (issue 1)](https://github.com/Altinn/altinn-authentication-frontend/issues/1): å bygge en React skjellapp.<br>
+og gjenbruke en del funksjonalitet derifra. 
 
 Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen ulik type informasjon, <br>
 gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 11.09.23: <br>
@@ -17,6 +12,17 @@ Brukeren skal rendyrkes for bruk mot aPI (Maskin-maskin) <br>
 og skal ikke være mulig å logge på med via portal.<br>
 Denne er noe uklar foreløpig da det ikke er 100% avklart hvor ting skal løse."
 <br>
+
+### Oppdateringer: 
+
+18.09.23: Backend issue 200 : https://github.com/Altinn/altinn-authentication/issues/200
+
+15.09.23: En skjell-app ligger nå i repo under /frontend/.<br>
+App kan kjøres, men viser så langt bare en feilmeldings-side.
+
+### Skisse
+[Første skisse til plan (issue 1)](https://github.com/Altinn/altinn-authentication-frontend/issues/1): å bygge en React skjellapp.<br>
+
 
 
 ### Brukerbehov
@@ -28,7 +34,7 @@ For å forstå problemet bør vi studere hvordan prosedyren gjøres idag i Altin
 Vi kunne også trenge intervjuer av brukere. Og gjerne eldre dokumentasjon på problemet.
 
 
-## Her er noen relevante linker:<br>
+### Her er noen relevante linker:<br>
 [Flytte Virksomhetsbruker (issue 221)](https://github.com/Altinn/altinn-authentication/issues/221):<br>
 "Virksomhetsbruker er en løsning vi fremover ønsker å videreutvikle og rendyrke for maskin-til-maskin kommunikasjon."
 
