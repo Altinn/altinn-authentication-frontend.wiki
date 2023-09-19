@@ -37,6 +37,6 @@ La oss avslutte denne litt lange (og muligens feilaktige) klargjøringen: hva er
 
 3. Hva har Altinn oppnådd? Altinn skal gjøre hverdagen for norske borgere enklere. Det finnes som sagt en måte å gi tilgang til Firma A sin informasjon (på Altinn) for Firma B i dag allerede, men det er flaskehalser både ved oppsettet for delegeringen av tilgangen for en person i Firma A, og det finnes tekniske flaskehalser for Firma B i deres daglige arbeid med informasjonsflyt til og fra Firma A sin informasjon på Altinn.
 
-Om Altinn kan eliminere disse flaskehalsene så sparer vi norske borgere mye arbeid. Dessuten vil Altinns anseelse stige om vi gir våre brukere mer skreddersydde, moderne (pene) løsninger som ikke fører til frustrasjon over håpløse websider. Det er selvsagt mulig at nordmenn er blitt bortskjemte, men dersom de blir frustrerte går det utover Altinn.
+Om Altinn kan eliminere disse flaskehalsene så sparer vi norske borgere mye arbeid. Dessuten vil Altinns anseelse stige om vi gir våre brukere mer skreddersydde, moderne (pene) løsninger som ikke fører til frustrasjon over websider. Det er selvsagt mulig at nordmenn er blitt bortskjemte, men dersom brukere blir frustrerte går det utover Altinn.
 
 
