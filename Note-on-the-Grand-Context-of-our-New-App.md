@@ -1,6 +1,6 @@
 This note was developed in the context of repo issue #8
 
-# Note on The Grand Context:
+# Note on The Grand Context
 
 Our app will serve the humble customer and citizen of the kingdom of Norway. I will in the following try to describe the difficulties and meta-difficulties with which we are confronted.
 
