@@ -7,10 +7,7 @@ og gjenbruke en del funksjonalitet derifra.
 Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen ulik type informasjon, <br>
 gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 11.09.23): <br>
 
-> "Behov for en løsning som gjør det mulig å opprette en "bruker" som gjør det mulig å [sic] <br>
-Brukeren skal rendyrkes for bruk mot aPI (Maskin-maskin) <br>
-og skal ikke være mulig å logge på med via portal.<br>
-Denne er noe uklar foreløpig da det ikke er 100% avklart hvor ting skal løse."
+> "Behov for en løsning som gjør det mulig å opprette en "bruker" som gjør det mulig å delegere rettigheter fra en virksomhet til en annen. Brukeren skal rendyrkes for bruk mot API (Maskin-maskin) og skal ikke være mulig å logge på med via portal. Denne er noe uklar foreløpig da det ikke er 100% avklart hvor ting skal løses."
 <br>
 
 ### Oppdateringer: 
