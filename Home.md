@@ -13,7 +13,7 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 ### Oppdateringer: 
 
 20.09.23: Frontend Overview page er tilgjengelig på <br> 
-http://localhost:5173/authfront/ui/offered-api-delegations/overview,
+http://localhost:5173/authfront/ui/offered-api-delegations/overview,<br>
 gitt at man har frontend app kjørende: se README her: <br>
 https://github.com/Altinn/altinn-authentication-frontend/blob/main/frontend/README.md
 
