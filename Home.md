@@ -12,6 +12,8 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 
 ### Oppdateringer: 
 
+20.09.23: Simen har nå satt opp vår BFF som /backend/ i repo root.
+
 20.09.23: Frontend Overview page er tilgjengelig på <br> 
 http://localhost:5173/authfront/ui/offered-api-delegations/overview,<br>
 gitt at man har frontend app kjørende: se README her: <br>
