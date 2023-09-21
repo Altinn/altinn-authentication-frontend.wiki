@@ -23,7 +23,8 @@ https://github.com/Altinn/altinn-authentication-frontend/blob/main/frontend/READ
 18.09.23: Backend issue 200 : https://github.com/Altinn/altinn-authentication/issues/200
 
 18.09.23: Vi har nå beskrivelse av brukerproblemer, i et Word-dokument fra <br>
-Post Nord Straalfors (kommer her). Tilsvarende problemer er beskrevet fra Visma og Fiken. 
+Post Nord Straalfors (kommer her). Tilsvarende problemer er beskrevet fra Visma og Fiken.<br>
+Oppdatering: Rune opplyser om at det skal finnes en YouTube video om Altinn fra Vista (!?). 
 
 15.09.23: En skjell-app ligger nå i repo under /frontend/.<br>
 App kan kjøres, men viser så langt bare en feilmeldings-side.
