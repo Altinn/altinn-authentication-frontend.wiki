@@ -12,7 +12,7 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 
 ### Oppdateringer: 
 
-21.09.23: Skissen til OverviewPage i Issue #2, er nå ferdig, og <br>
+21.09.23: Skissen til OverviewPage i Issue #2, er nå ferdig (visuelt sett), og <br>
 tilgjengelig (om app kjører) på : http://localhost:5173/authfront/ui/auth/overview
 
 20.09.23: Simen har nå satt opp vår BFF som /backend/ i repo root.
