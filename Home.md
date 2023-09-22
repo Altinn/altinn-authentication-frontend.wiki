@@ -12,6 +12,10 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 
 ### Oppdateringer: 
 
+22.09.23: Simens BFF kjører nå på PC, og får kontakt React Vite server.<br>
+BFF kan også kjøre på Mac, men får foreløpig ikke kontakt med Vite server.<br>
+OverviewPage er nå linket til den nye CreationPage. SinglePageApp --> TwoPageApp.
+
 21.09.23: Skissen til OverviewPage i Issue #2, er nå ferdig (visuelt sett), og <br>
 tilgjengelig (om app kjører) på : http://localhost:5173/authfront/ui/auth/overview
 
