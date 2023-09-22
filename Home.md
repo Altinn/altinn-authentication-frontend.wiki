@@ -12,6 +12,9 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 
 ### Oppdateringer: 
 
+22.09.23: En DirectConsentPage (issue #17) er satt opp, og kan nås på <br>
+http://localhost:5173/authfront/ui/auth/directconsent
+
 22.09.23: Simens BFF kjører nå på PC, og får kontakt React Vite server.<br>
 BFF kan også kjøre på Mac, men får foreløpig ikke kontakt med Vite server.<br>
 OverviewPage er nå linket til den nye CreationPage. SinglePageApp --> TwoPageApp.
