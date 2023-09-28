@@ -1,4 +1,4 @@
-## Velkommen til altinn-authentication-frontend prosjektet.
+## Velkommen til altinn-authentication-frontend prosjektet
 
 Vi ønsker her i første omgang å bygge en frontend for autentisering backend,<br>
 på samme lest som [altinn-access-management-frontend](https://github.com/Altinn/altinn-access-management-frontend),<br>
