@@ -12,6 +12,13 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 
 ### Oppdateringer: 
 
+29.09:23: Det er nå kontakt mellom frontend og bff. Om en kjører opp frontend <br>
+med Vite server (se README i /frontend/ sub-repo), og kjører opp bff med Kestrel server <br>
+(se README i /bff/ sub-repo, men kort sagt, kjør dotnet run der .csproj filen er), <br>
+så er SWAGGER oversikt over API tilgjengelig på http://localhost:5191/swagger/index.html <br>
+og vår frontend Overview side tilgjengelig på http://localhost:5191/authfront/ui/auth/overview <br>
+Dette fungerer nå både på Mac og på PC.
+
 22.09.23: En DirectConsentPage (issue #17) er satt opp, og kan nås på <br>
 http://localhost:5173/authfront/ui/auth/directconsent <br>
 SinglePageApp --> ThreePageApp.
