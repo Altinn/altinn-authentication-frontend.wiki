@@ -63,7 +63,7 @@ For å forstå problemet bør vi studere hvordan prosedyren gjøres idag i Altin
 Vi kunne også trenge intervjuer av brukere. Og gjerne eldre dokumentasjon på problemet.
 
 
-### Her er noen relevante linker:<br>
+### Her er noen relevante linker:
 [Flytte Virksomhetsbruker (issue 221)](https://github.com/Altinn/altinn-authentication/issues/221):<br>
 "Virksomhetsbruker er en løsning vi fremover ønsker å videreutvikle og rendyrke for maskin-til-maskin kommunikasjon."
 
