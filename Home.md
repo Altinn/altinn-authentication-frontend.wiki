@@ -12,9 +12,10 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 
 ### Oppdateringer: 
 
-04.10.23: Det er nå mulig å kjøre API kall fra React app <br>
+05.10.23: Det er nå mulig å kjøre API kall fra React app <br>
 til Dotnet app, og resultatene går inn i Redux Store, og fra der<br>
-til skjerm. 
+til skjerm. UserInfoBar øverst har nå Testur Testursson, for TestParty<br>
+http://localhost:5191/authfront/ui/auth/overview
 
 29.09:23: Det er nå kontakt mellom frontend og bff. Om en kjører opp frontend <br>
 med Vite server (se README i /frontend/ sub-repo), og kjører opp bff med Kestrel server <br>
