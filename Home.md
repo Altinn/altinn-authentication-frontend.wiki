@@ -12,6 +12,15 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 
 ### Oppdateringer: 
 
+06.10.23: Det er nå snakk om 3 ulike bruker-flyter.<br>
+Her er et forsøk på oppsummering med dummy-sider:<br>
+1) DirekteGodkjennelse (fra epost o.l.): http://localhost:5173/authfront/ui/auth/directconsent <br>
+2) Opprettelse av systembruker fra FORHÅNDSGODKJENT leverandør: http://localhost:5191/authfront/ui/auth/creation <br>
+3) Opprettelse av systembruker fra SELV-VALGT leverandør: http://localhost:5191/authfront/ui/auth/customcreation <br>
+
+I tillegg har vi en Oversiktsside: http://localhost:5191/authfront/ui/auth/overview <br>
+mens en femte side er snart på vei. 
+
 05.10.23: Det er nå mulig å kjøre API kall fra React app <br>
 til Dotnet app, og resultatene går inn i Redux Store, og fra der<br>
 til skjerm. UserInfoBar øverst har nå Testur Testursson, for TestParty<br>
