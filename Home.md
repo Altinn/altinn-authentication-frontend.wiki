@@ -18,7 +18,7 @@ Her er et forsøk på oppsummering med dummy-sider:<br>
 2) Opprettelse av systembruker fra FORHÅNDSGODKJENT leverandør: http://localhost:5191/authfront/ui/auth/creation <br>
 3) Opprettelse av systembruker fra SELV-VALGT leverandør: http://localhost:5191/authfront/ui/auth/customcreation <br>
 
-I tillegg har vi:
+I tillegg har vi: <br>
 4) En Oversiktsside: http://localhost:5191/authfront/ui/auth/overview <br>
 5) En Maskinporten Int og Adm side: http://localhost:5191/authfront/ui/auth/maskinportenadm
 
