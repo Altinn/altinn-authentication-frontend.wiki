@@ -25,7 +25,7 @@ og vår frontend Overview side tilgjengelig på http://localhost:5191/authfront/
 Dette fungerer nå både på Mac og på PC.
 
 22.09.23: En DirectConsentPage (issue #17) er satt opp, og kan nås på <br>
-http://localhost:5173/authfront/ui/auth/directconsent <br>
+http://localhost:5191/authfront/ui/auth/directconsent <br>
 SinglePageApp --> ThreePageApp.
 
 22.09.23: Simens BFF kjører nå på PC, og får kontakt React Vite server.<br>
