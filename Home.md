@@ -92,8 +92,17 @@ Vi kunne også trenge intervjuer av brukere. Og gjerne eldre dokumentasjon på p
 ### Her er noen relevante linker:
 
 [Ny maskin-maskin autentisering: nye avklaringer: (issue 331)](https://github.com/Altinn/altinn-authentication/issues/331):<br>
-"<se nye skjema, nye diagram nye ideer>."
-
+Nye skjema, nye sider, nye diagram, nye ideer>. Etter møter med Maskinporten m.m.
+```json
+{
+"id": "12ffc244-e86e-4d7e-9016-cfd0c1ab8b6d",
+"Title": "Regnskapssystem Visma",
+"Description": "Dette er regnskapssystemet vi bruker. Det er knyttet til abonnementet for Visma. Tore har detaljer om lisens",
+"Client_id": "1d1e8d75-5dc4-4d42-b5a3-111741c8d1ea"
+"SystemTypeid": "null",
+"Created": "2023-12-24 : 18:30"
+}
+```
 
 [Flytte Virksomhetsbruker (issue 221)](https://github.com/Altinn/altinn-authentication/issues/221):<br>
 "Virksomhetsbruker er en løsning vi fremover ønsker å videreutvikle og rendyrke for maskin-til-maskin kommunikasjon."
