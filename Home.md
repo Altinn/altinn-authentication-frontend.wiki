@@ -90,6 +90,11 @@ Vi kunne også trenge intervjuer av brukere. Og gjerne eldre dokumentasjon på p
 
 
 ### Her er noen relevante linker:
+
+[Ny maskin-maskin autentisering: nye avklaringer: (issue 331)](https://github.com/Altinn/altinn-authentication/issues/331):<br>
+"<se nye skjema, nye diagram nye ideer>."
+
+
 [Flytte Virksomhetsbruker (issue 221)](https://github.com/Altinn/altinn-authentication/issues/221):<br>
 "Virksomhetsbruker er en løsning vi fremover ønsker å videreutvikle og rendyrke for maskin-til-maskin kommunikasjon."
 
