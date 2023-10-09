@@ -16,11 +16,11 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 bør gå via React app på port 5173, altså de 5 sidene er:<br>
 
 1) En Oversiktsside: http://localhost:5173/authfront/ui/auth/overview <br>
-2) Opprettelse av systembruker fra FORHÅNDSGODKJENT leverandør: http://localhost:5173/authfront/ui/auth/creation <br>
-3) Opprettelse av systembruker fra SELV-VALGT leverandør: http://localhost:5173/authfront/ui/auth/customcreation <br>
-4) En Maskinporten Int og Adm side: http://localhost:5173/authfront/ui/auth/maskinportenadm <br>
-5) DirekteGodkjennelse (fra epost o.l.): http://localhost:5173/authfront/ui/auth/directconsent <br>
-
+2) Opprettelse av systembruker fra Liste over Leverandører: http://localhost:5173/authfront/ui/auth/creation <br>
+3) Opprett integrasjon selv i Maskinporten: http://localhost:5173/authfront/ui/auth/maskinportenadm <br>
+<br>
+4) DirekteGodkjennelse (fra epost o.l.): http://localhost:5173/authfront/ui/auth/directconsent <br>
+5) Den femte siden er ikke lenger i brukerflyt: http://localhost:5173/authfront/ui/auth/customcreation <br>
 <br><br>
 06.10.23: Det er nå snakk om 3 ulike bruker-flyter.<br>
 Her er et forsøk på oppsummering med dummy-sider:<br>
