@@ -10,7 +10,7 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 > "Behov for en løsning som gjør det mulig å opprette en "bruker" som gjør det mulig å delegere rettigheter fra en virksomhet til en annen. Brukeren skal rendyrkes for bruk mot API (Maskin-maskin) og skal ikke være mulig å logge på med via portal. Denne er noe uklar foreløpig da det ikke er 100% avklart hvor ting skal løses."
 <br>
 
-### Oppdateringer: 
+### Oppdateringer om arbeidet: 
 
 10.10.23: BFF Dotnet app, nå støttet av LokalTest Docker container, og Lokaltest dotnet app,<br>
 skal nå snart være tilgjengelig for ny integrasjon opp mot Frontend React App. Dette krever da at <br>
@@ -86,7 +86,9 @@ Oppdatering: Rune opplyser om at det skal finnes en YouTube video om Altinn fra 
 15.09.23: En skjell-app ligger nå i repo under /frontend/.<br>
 App kan kjøres, men viser så langt bare en feilmeldings-side.
 
-### Skisse
+<br>
+
+### Skisse til plan
 [Første skisse til plan (issue 1)](https://github.com/Altinn/altinn-authentication-frontend/issues/1): å bygge en React skjellapp.<br>
 
 Her er en skisse av arkitektur fra Altinn Docs: <br>
