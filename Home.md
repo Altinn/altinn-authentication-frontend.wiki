@@ -114,7 +114,7 @@ gjennom Altinn for å finne frem til rette innstillinger, kan man se på YouTube
 
 ### Her er noen relevante linker:
 
-[Ny maskin-maskin autentisering: nye avklaringer: (issue 331)](https://github.com/Altinn/altinn-authentication/issues/331):<br>
+[Ny maskin-maskin autentisering: nye avklaringer per 9. oktober: (issue 331)](https://github.com/Altinn/altinn-authentication/issues/331):<br>
 Nye skjema, nye sider, nye diagram, nye ideer>. Etter møter med Maskinporten m.m.<br>
 Dette json-objektet under er essensen av systemBruker:
 ```json
