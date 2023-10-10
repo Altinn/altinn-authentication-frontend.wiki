@@ -92,6 +92,7 @@ App kan kjøres, men viser så langt bare en feilmeldings-side.
 Her er en skisse av arkitektur fra Altinn Docs: <br>
 https://[docs.altinn.studio/technology/architecture/components/infrastructure/altinn.infrastructure.drawio.svg](https://docs.altinn.studio/technology/architecture/components/infrastructure/altinn.infrastructure.drawio.svg)
 
+<br>
 
 ### Brukerbehov
 En hovedutfordring er å gjøre tilgang så enkel og innbydende at kunder (av e.g. Visma) ikke faller av.<br>
