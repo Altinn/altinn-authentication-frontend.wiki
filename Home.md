@@ -19,7 +19,7 @@ Frontend Vite server React app.
 
 React app har blitt oppdatert med ny Redux global State funksjonalitet. Informasjon gitt i CreationPage<br>
 vil nå bli brukt til å lage en ny systemUser i listen i OverviewPage. Linkene direkte til React app <br>
-er det samme (se under her).
+er de samme (se oppdatering av 09.10.23 under her).
 
 
 
