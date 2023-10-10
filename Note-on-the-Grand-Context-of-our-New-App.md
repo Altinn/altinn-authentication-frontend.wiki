@@ -29,7 +29,7 @@ Hva skjer etter at Ola har klikket på knappen? Da får ArthurDent A/S direkte t
 
 La oss foreløpig ignorere nøyaktig hva og hvordan "avgrenset tilgang" blir oppnådd. Sikkerhet er åpenbart en viktig side ved dette problemet.
 
-La oss avslutte denne litt lange (og kraftig forenklede) klargjøringen: hva er det de 3 parter har oppnådd?
+La oss avslutte denne litt lange (og likevel kraftig forenklede) klargjøringen: hva er det de 3 parter har oppnådd?
 
 1. Ola har blitt kvitt de besværlige skattegreiene til sitt firma Pølsebu A/S ved å gi dem til ArthurDent A/S uten å måtte forstå Altinn2 sine websider for tilgang mellom firmaer.
 
