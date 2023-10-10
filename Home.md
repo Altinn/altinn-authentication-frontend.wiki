@@ -105,7 +105,8 @@ Vi kunne også trenge intervjuer av brukere. Og gjerne eldre dokumentasjon på p
 ### Her er noen relevante linker:
 
 [Ny maskin-maskin autentisering: nye avklaringer: (issue 331)](https://github.com/Altinn/altinn-authentication/issues/331):<br>
-Nye skjema, nye sider, nye diagram, nye ideer>. Etter møter med Maskinporten m.m.
+Nye skjema, nye sider, nye diagram, nye ideer>. Etter møter med Maskinporten m.m.<br>
+Dette json-objektet under er essensen av systemBruker:
 ```json
 {
 "id": "12ffc244-e86e-4d7e-9016-cfd0c1ab8b6d",
