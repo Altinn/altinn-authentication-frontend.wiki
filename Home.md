@@ -107,6 +107,7 @@ gjennom Altinn for å finne frem til rette innstillinger, kan man se på YouTube
 ["Visma eAccounting - Sette opp Altinn innstillinger"](https://www.youtube.com/watch?v=C9j7ogCXYfk)
 
 
+<br><br>
 
 ### Her er noen relevante linker:
 
