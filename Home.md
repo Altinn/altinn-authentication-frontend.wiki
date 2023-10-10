@@ -12,6 +12,17 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 
 ### Oppdateringer: 
 
+10.10.23: BFF Dotnet app, nå støttet av LokalTest Docker container, og Lokaltest dotnet app,<br>
+skal nå snart være tilgjengelig for ny integrasjon opp mot Frontend React App. Dette krever da at <br>
+man har 4 systemer kjørende samtidig: BFF dotnet app, LokalHost dotnet app, LokalHost Docker, og <br>
+Frontend Vite server React app.
+
+React app har blitt oppdatert med ny Redux global State funksjonalitet. Informasjon gitt i CreationPage<br>
+vil nå bli brukt til å lage en ny systemUser i listen i OverviewPage. Linkene direkte til React app <br>
+er det samme (se under her).
+
+
+
 09.10:23: Dotnet app er nå under oppgradering (Cookie etc), så kjøringer p.t. <br>
 bør gå via React app på port 5173, altså de 5 sidene er:<br>
 
