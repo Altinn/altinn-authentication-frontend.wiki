@@ -99,7 +99,13 @@ Dette har vært et problem i Altinn2.
 
 For å forstå problemet bør vi studere hvordan prosedyren gjøres idag i Altinn2. 
 
-Vi kunne også trenge intervjuer av brukere. Og gjerne eldre dokumentasjon på problemet.
+Vi kunne også trenge intervjuer av brukere. Og gjerne eldre dokumentasjon på problemet (mangler).
+
+Et offentlig tilgjengelig eksempel på hvordan Visma, <br>
+og andre leverandører, prøver guide sine prospektive kunder<br>
+gjennom Altinn for å finne frem til rette innstillinger, kan man se på YouTube:<br>
+["Visma eAccounting - Sette opp Altinn innstillinger"](https://www.youtube.com/watch?v=C9j7ogCXYfk)
+
 
 
 ### Her er noen relevante linker:
