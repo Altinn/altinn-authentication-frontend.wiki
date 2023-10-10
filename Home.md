@@ -117,6 +117,9 @@ Dette json-objektet under er essensen av systemBruker:
 "Created": "2023-12-24 : 18:30"
 }
 ```
+For en bredere beskrivelse se også Altinn-authentication repo 
+[issue 200](https://github.com/Altinn/altinn-authentication/issues/200)
+
 
 [Flytte Virksomhetsbruker (issue 221)](https://github.com/Altinn/altinn-authentication/issues/221):<br>
 "Virksomhetsbruker er en løsning vi fremover ønsker å videreutvikle og rendyrke for maskin-til-maskin kommunikasjon."
