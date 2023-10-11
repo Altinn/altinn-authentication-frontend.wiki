@@ -24,7 +24,20 @@ app-localtest repo. Så gå til katalog /src/ og kjør med dotnet run.
 
 Dersom man nå har disse 4 prosessene kjørende, Vite server, BFF, localtest dotnet app,
 og NginX "loadbalancer", så vil man ennå få feilmeldinger fordi man må opprette 
-en katalog AltinnPlatformLocal 
+en katalog AltinnPlatformLocal i rot. For min bruker, torhol, som ligger i 
+> /c/Users/torhol
+
+Så må man gå til /c/ og opprette katalogen med:
+> mkdir AltinnPlatformLocal
+
+Til slutt må man sette noen lokale paths i appsettings.json i /app-localtest/src/appsettings.json  : <br>
+under "LocalPlatformSettings" objektet
+der settes "AppRepositoryBasePath": "C:/Users/torhol/repos/digdir",<br>
+og der settes "LocalTestingStaticTestDataPath": "C:/Users/torhol/repos/digdir/app-localtest/testdata"
+
+
+
+<br><br>
 
 10.10.23: BFF Dotnet app, nå støttet av LokalTest Docker container, og Lokaltest dotnet app,
 skal nå snart være tilgjengelig for ny integrasjon opp mot Frontend React App. Dette krever da at 
