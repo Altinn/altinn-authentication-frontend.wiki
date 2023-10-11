@@ -31,9 +31,10 @@ Så må man gå til /c/ og opprette katalogen med:
 > mkdir AltinnPlatformLocal
 
 Til slutt må man sette noen lokale paths i appsettings.json i /app-localtest/src/appsettings.json  : <br>
-under "LocalPlatformSettings" objektet
-der settes "AppRepositoryBasePath": "C:/Users/torhol/repos/digdir",<br>
-og der settes "LocalTestingStaticTestDataPath": "C:/Users/torhol/repos/digdir/app-localtest/testdata"
+under "LocalPlatformSettings" objektet der settes følgende to: <br>
+> "AppRepositoryBasePath": "C:/Users/torhol/repos/digdir"
+
+> "LocalTestingStaticTestDataPath": "C:/Users/torhol/repos/digdir/app-localtest/testdata"
 
 Om man nå i en browser går til http://local.altinn.cloud/ <br>
 så skulle man nå få tilgang til en webside der man kan <br>
