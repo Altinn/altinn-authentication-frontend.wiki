@@ -35,6 +35,15 @@ under "LocalPlatformSettings" objektet
 der settes "AppRepositoryBasePath": "C:/Users/torhol/repos/digdir",<br>
 og der settes "LocalTestingStaticTestDataPath": "C:/Users/torhol/repos/digdir/app-localtest/testdata"
 
+Om man nå i en browser går til http://local.altinn.cloud/ <br>
+så skulle man nå få tilgang til en webside der man kan <br>
+klikke på "Proceed to app"
+
+Man vil da bli møtt med en blank, blå side, under URI
+http://local.altinn.cloud/authfront/ui/
+
+Om man så legger til http://local.altinn.cloud/authfront/ui/auth/overview <br>
+skulle vår hovedside dukke opp.
 
 
 <br><br>
