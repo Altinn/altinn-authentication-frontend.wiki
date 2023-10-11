@@ -15,6 +15,7 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 11.10.23: For å sette opp LocalTest Docker må Altinn repo app-localtest lastes ned.
 Man laster også ned branch AuthFrontLokalTest og kjører fra den greinen
 > docker-compose up -d --build
+
 Dette forutsetter at man har Docker Desktop installert.
 I Docker kan man nå se 4 containere kjøre, inkludert en kalt "localtest".
 Denne skal stoppes. Vi er interessert i container "localtest-loadbalancer"
