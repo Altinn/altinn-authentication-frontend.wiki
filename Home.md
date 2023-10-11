@@ -12,6 +12,19 @@ gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 
 
 ### Oppdateringer om arbeidet: 
 
+11.10.23: For å sette opp LocalTest Docker må Altinn repo app-localtest lastes ned.
+Man laster også ned branch AuthFrontLokalTest og kjører fra den greinen
+> docker-compose up -d --build
+Dette forutsetter at man har Docker Desktop installert.
+I Docker kan man nå se 4 containere kjøre, inkludert en kalt "localtest".
+Denne skal stoppes. Vi er interessert i container "localtest-loadbalancer"
+som er en NginX server som skal kommunisere mellom vår BFF og dotnet app i
+app-localtest repo. Så gå til katalog /src/ og kjør med dotnet run.
+
+Dersom man nå har disse 4 prosessene kjørende, Vite server, BFF, localtest dotnet app,
+og NginX "loadbalancer", så vil man ennå få feilmeldinger fordi man må opprette 
+en katalog AltinnPlatformLocal 
+
 10.10.23: BFF Dotnet app, nå støttet av LokalTest Docker container, og Lokaltest dotnet app,
 skal nå snart være tilgjengelig for ny integrasjon opp mot Frontend React App. Dette krever da at 
 man har 4 systemer kjørende samtidig: BFF dotnet app, LokalHost dotnet app, LokalHost Docker, og 
