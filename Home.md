@@ -1,11 +1,11 @@
 ## Velkommen til altinn-authentication-frontend prosjektet
 
-Vi ønsker her i første omgang å bygge en frontend for autentisering backend,<br>
-på samme lest som [altinn-access-management-frontend](https://github.com/Altinn/altinn-access-management-frontend),<br>
+Vi ønsker her i første omgang å bygge en frontend for autentisering backend,
+på samme lest som [altinn-access-management-frontend](https://github.com/Altinn/altinn-access-management-frontend),
 og gjenbruke en del funksjonalitet derifra. 
 
-Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen ulik type informasjon, <br>
-gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 11.09.23): <br>
+Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen ulik type informasjon, 
+gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 11.09.23): 
 
 > "Behov for en løsning som gjør det mulig å opprette en "bruker" som gjør det mulig å delegere rettigheter fra en virksomhet til en annen. Brukeren skal rendyrkes for bruk mot API (Maskin-maskin) og skal ikke være mulig å logge på med via portal. Denne er noe uklar foreløpig da det ikke er 100% avklart hvor ting skal løses."
 <br>
