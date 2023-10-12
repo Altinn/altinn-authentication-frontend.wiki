@@ -14,7 +14,7 @@ Vi ønsker, i første omgang, å bygge en frontend for autentisering backend,<br
 på samme lest som [altinn-access-management-frontend](https://github.com/Altinn/altinn-access-management-frontend),
 og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdateringer om arbeidet her.<br>
 
-
+<br>
 
 ### Oppdateringer om arbeidet: 
 
