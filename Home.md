@@ -4,37 +4,61 @@ Vi ønsker her i første omgang å bygge en frontend for autentisering backend,
 på samme lest som [altinn-access-management-frontend](https://github.com/Altinn/altinn-access-management-frontend),
 og gjenbruke en del funksjonalitet derifra. 
 
-Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen ulik type informasjon, 
-gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 11.09.23): 
+Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen ulik type informasjon, gammel og ny. Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 11.09.23): 
 
 > "Behov for en løsning som gjør det mulig å opprette en "bruker" som gjør det mulig å delegere rettigheter fra en virksomhet til en annen. Brukeren skal rendyrkes for bruk mot API (Maskin-maskin) og skal ikke være mulig å logge på med via portal. Denne er noe uklar foreløpig da det ikke er 100% avklart hvor ting skal løses."
 <br>
 
 ### Oppdateringer om arbeidet: 
 
-11.10.23: For å sette opp LocalTest Docker må Altinn repo app-localtest lastes ned.
-Man laster også ned branch AuthFrontLokalTest og kjører fra den greinen
+12.10.23: For å få kjørt våre apper lokalt, trenger man nå to ekstra <br>
+prosesser, en Docker NginX container, og en LocalTest dotnet app, kjørende fra <br> 
+Altinn repo /app-localtest/
+
+For å sette opp LocalTest Docker må repo app-localtest lastes ned med git.<br>
+
+Man henter branch <b>AuthFrontLokalTest</b> og kjører derfra<br>
 > docker-compose up -d --build
 
 Dette forutsetter at man har Docker Desktop installert.
-I Docker kan man nå se 4 containere kjøre, inkludert en kalt "localtest".
-Denne skal stoppes. Vi er interessert i container "localtest-loadbalancer"
-som er en NginX server som skal kommunisere mellom vår BFF og dotnet app i
-app-localtest repo. Så gå til katalog /src/ og kjør med dotnet run.
 
-Dersom man nå har disse 4 prosessene kjørende, Vite server, BFF, localtest dotnet app,
-og NginX "loadbalancer", så vil man ennå få feilmeldinger fordi man må opprette 
-en katalog AltinnPlatformLocal i rot. For min bruker, torhol, som ligger i 
+I Docker kan man nå se 4 containere kjøre, inkludert en kalt "localtest". <br>
+Denne skal stoppes i Docker, men startes opp i et shell vindu.<br>
+Så gå til katalog /src/ (skal ha LocalTest.csproj) og kjør med 
+> dotnet run
+
+Det er Docker container "localtest-loadbalancer" som er sentral, og<br>
+som er en NginX server som skal kommunisere mellom vår BFF <br> 
+og LocalTest dotnet app fra app-localtest repo. 
+
+Dersom man nå har disse 4 prosessene kjørende, Vite server, BFF dotnet app, LocalTest dotnet app, og NginX "loadbalancer" Docker container, så vil man ennå få feilmeldinger fordi man må opprette en katalog AltinnPlatformLocal på den datamaskinen man arbeider på.
+
+Eksempel: For en bruker, torhol, som ligger på en Digdir PC på:
 > /c/Users/torhol
 
-Så må man gå til /c/ og opprette katalogen med:
+Så kan man gå til /c/ og opprette katalogen med:
 > mkdir AltinnPlatformLocal
 
-Til slutt må man sette noen lokale paths i appsettings.json i /app-localtest/src/appsettings.json  : <br>
-under "LocalPlatformSettings" objektet der settes følgende to: <br>
-> "AppRepositoryBasePath": "C:/Users/torhol/repos/digdir"
+Eventuelt kan man sette path til AltinnPlatformLocal i <br> 
+> /app-localtest/src/appsettings.json  : <br>
 
+I appsettings.json, I "LocalPlatformSettings" objektet,<br>
+må man også sette følgende 2 paths:<br>
+
+> "AppRepositoryBasePath": "C:/Users/torhol/repos/digdir"
 > "LocalTestingStaticTestDataPath": "C:/Users/torhol/repos/digdir/app-localtest/testdata"
+
+Et annet fungerende eksempel, fra Mac er:
+
+```json
+ "LocalPlatformSettings": {
+    "LocalAppMode": "file",
+    "LocalAppUrl": "http://localhost:5006",
+    "LocalTestingStorageBasePath": "/Users/torgeirholen/Projects/AltinnPlatformLocal/",
+    "AppRepositoryBasePath": "/Users/torgeirholen/repos/digdir",
+    "LocalTestingStaticTestDataPath": "/Users/torgeirholen/repos/digdir/app-localtest/testdata"
+  }
+```
 
 Om man nå i en browser går til http://local.altinn.cloud/ <br>
 så skulle man nå få tilgang til en webside der man kan <br>
@@ -43,7 +67,8 @@ klikke på "Proceed to app"
 Man vil da bli møtt med en blank, blå side, under URI
 http://local.altinn.cloud/authfront/ui/
 
-Om man så legger til http://local.altinn.cloud/authfront/ui/auth/overview <br>
+Om man så utvider URL til <br>
+> http://local.altinn.cloud/authfront/ui/auth/overview <br>
 skulle vår hovedside dukke opp.
 
 
