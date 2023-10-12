@@ -46,7 +46,7 @@ sette en annen path til AltinnPlatformLocal i <br>
 I appsettings.json, i "LocalPlatformSettings" objektet,<br>
 må man også sette følgende 2 paths:<br>
 
-> "AppRepositoryBasePath": "C:/Users/torhol/repos/digdir"
+> "AppRepositoryBasePath": "C:/Users/torhol/repos/digdir" <br>
 > "LocalTestingStaticTestDataPath": "C:/Users/torhol/repos/digdir/app-localtest/testdata"
 
 Et annet fungerende eksempel, fra Mac er:
