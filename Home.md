@@ -24,7 +24,7 @@ Dette forutsetter at man har Docker Desktop installert.
 
 I Docker kan man nå se 4 containere kjøre, inkludert en kalt "localtest". <br>
 Denne skal stoppes i Docker, men startes opp i et shell vindu.<br>
-Så gå til katalog /src/ (skal ha LocalTest.csproj) og kjør med 
+Så gå til repo katalog /app-localtest/src/ (skal ha LocalTest.csproj) og kjør med 
 > dotnet run
 
 Det er Docker container "localtest-loadbalancer" som er sentral, og<br>
