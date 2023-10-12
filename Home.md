@@ -6,14 +6,15 @@ og linke sammen ulik type informasjon, gammel og ny.
 Foreløpig er endel uklart, inkludert hovedplanene (issue 221 per 11.09.23).<br>
 Se også egen side for Planskisser, Brukerbehov og Relevante lenker til sentrale issues.
 
+> "Behov for en løsning som gjør det mulig å opprette en "bruker" som gjør det mulig å delegere rettigheter fra en virksomhet til en annen. Brukeren skal rendyrkes for bruk mot API (Maskin-maskin) og skal ikke være mulig å logge på med via portal. Denne er noe uklar foreløpig da det ikke er 100% avklart hvor ting skal løses."
+<br>
+
 
 Vi ønsker, i første omgang, å bygge en frontend for autentisering backend,<br>
 på samme lest som [altinn-access-management-frontend](https://github.com/Altinn/altinn-access-management-frontend),
-og gjenbruke en del funksjonalitet derifra. 
+og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdateringer om arbeidet her.
 
 
-> "Behov for en løsning som gjør det mulig å opprette en "bruker" som gjør det mulig å delegere rettigheter fra en virksomhet til en annen. Brukeren skal rendyrkes for bruk mot API (Maskin-maskin) og skal ikke være mulig å logge på med via portal. Denne er noe uklar foreløpig da det ikke er 100% avklart hvor ting skal løses."
-<br>
 
 ### Oppdateringer om arbeidet: 
 
