@@ -13,7 +13,7 @@ Et mål med denne wikien er å prøve følge prosjektutviklingen og linke sammen
 
 12.10.23: For å få kjørt våre apper lokalt, trenger man nå to ekstra <br>
 prosesser, en Docker NginX container, og en LocalTest dotnet app, kjørende fra <br> 
-Altinn repo /app-localtest/
+nedlastet Altinn repo /app-localtest/
 
 For å sette opp LocalTest Docker må repo app-localtest lastes ned med git.<br>
 
