@@ -65,12 +65,12 @@ Om man nå i en browser går til http://local.altinn.cloud/ <br>
 så skulle man nå få tilgang til en webside der man kan <br>
 klikke på "Proceed to app"
 
-Man vil da bli møtt med en blank, blå side, under URI
+Man vil da bli møtt med en blank, blå side, under URL
 http://local.altinn.cloud/authfront/ui/
 
 Om man så utvider URL til <br>
 > http://local.altinn.cloud/authfront/ui/auth/overview <br>
-skulle vår hovedside dukke opp.
+skulle vår frontend apps hovedside dukke opp.
 
 
 <br><br>
