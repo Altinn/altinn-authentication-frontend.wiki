@@ -18,7 +18,7 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 
 ### Oppdateringer om arbeidet: 
 
-12.10.23: For å få kjørt våre apper lokalt, trenger man nå to ekstra <br>
+<b>12.10.23:</b> For å få kjørt våre apper lokalt, trenger man nå to ekstra <br>
 prosesser, en Docker NginX container, og en LocalTest dotnet app, kjørende fra <br> 
 nedlastet Altinn repo /app-localtest/
 
@@ -82,7 +82,7 @@ skulle vår frontend apps hovedside dukke opp.
 
 <br><br>
 
-10.10.23: BFF Dotnet app, nå støttet av LokalTest Docker container, og Lokaltest dotnet app,
+<b>10.10.23:</b> BFF Dotnet app, nå støttet av LokalTest Docker container, og Lokaltest dotnet app,
 skal nå snart være tilgjengelig for ny integrasjon opp mot Frontend React App. Dette krever da at 
 man har 4 systemer kjørende samtidig: BFF dotnet app, LokalHost dotnet app, LokalHost Docker, og 
 Frontend Vite server React app.
@@ -105,7 +105,7 @@ I tillegg har vi: <br>
 5) Den femte siden er ikke lenger i brukerflyt: http://localhost:5173/authfront/ui/auth/customcreation <br>
 <br><br>
 
-06.10.23: Det er nå snakk om 3 ulike bruker-flyter.<br>
+<b>06.10.23:</b> Det er nå snakk om 3 ulike bruker-flyter.<br>
 Her er et forsøk på oppsummering med dummy-sider:<br>
 1) DirekteGodkjennelse (fra epost o.l.): http://localhost:5191/authfront/ui/auth/directconsent <br>
 2) Opprettelse av systembruker fra FORHÅNDSGODKJENT leverandør: http://localhost:5191/authfront/ui/auth/creation <br>
@@ -116,44 +116,44 @@ I tillegg har vi: <br>
 4) En Oversiktsside: http://localhost:5191/authfront/ui/auth/overview <br>
 5) En Maskinporten Int og Adm side: http://localhost:5191/authfront/ui/auth/maskinportenadm
 
-05.10.23: Det er nå mulig å kjøre API kall fra React app <br>
+<b>05.10.23:</b> Det er nå mulig å kjøre API kall fra React app <br>
 til Dotnet app, og resultatene går inn i Redux Store, og fra der<br>
 til skjerm. UserInfoBar øverst har nå Testur Testursson, for TestParty<br>
 http://localhost:5191/authfront/ui/auth/overview
 
-29.09:23: Det er nå kontakt mellom frontend og bff. Om en kjører opp frontend 
+<b>29.09:23:</b> Det er nå kontakt mellom frontend og bff. Om en kjører opp frontend 
 med Vite server (se README i /frontend/ sub-repo), og kjører opp bff med Kestrel server 
 (se README i /bff/ sub-repo, men kort sagt, kjør dotnet run der .csproj filen er), 
 så er SWAGGER oversikt over API tilgjengelig på http://localhost:5191/swagger/index.html 
 og vår frontend Overview side tilgjengelig på http://localhost:5191/authfront/ui/auth/overview 
 Dette fungerer nå både på Mac og på PC.
 
-22.09.23: En DirectConsentPage (issue #17) er satt opp, og kan nås på <br>
+<b>22.09.23:</b> En DirectConsentPage (issue #17) er satt opp, og kan nås på <br>
 http://localhost:5191/authfront/ui/auth/directconsent <br>
 SinglePageApp --> ThreePageApp.
 
-22.09.23: Simens BFF kjører nå på PC, og får kontakt React Vite server.<br>
+<b>22.09.23:</b> Simens BFF kjører nå på PC, og får kontakt React Vite server.<br>
 BFF kan også kjøre på Mac, men får foreløpig ikke kontakt med Vite server.<br>
 OverviewPage er nå linket til den nye CreationPage. SinglePageApp --> TwoPageApp.
 
-21.09.23: Skissen til OverviewPage i Issue #2, er nå ferdig (visuelt sett), og <br>
+<b>21.09.23:</b> Skissen til OverviewPage i Issue #2, er nå ferdig (visuelt sett), og <br>
 tilgjengelig (om app kjører) på : http://localhost:5173/authfront/ui/auth/overview
 
-20.09.23: Simen har nå satt opp vår BFF som /backend/ i repo root.
+<b>20.09.23:</b> Simen har nå satt opp vår BFF som /backend/ i repo root.
 
-20.09.23: Frontend Overview page er tilgjengelig på <br> 
+<b>20.09.23:</b> Frontend Overview page er tilgjengelig på <br> 
 http://localhost:5173/authfront/ui/offered-api-delegations/overview,<br>
 gitt at man har frontend app kjørende: se README her: <br>
 https://github.com/Altinn/altinn-authentication-frontend/blob/main/frontend/README.md
 
 
-18.09.23: Backend issue 200 : https://github.com/Altinn/altinn-authentication/issues/200
+<b>18.09.23:</b> Backend issue 200 : https://github.com/Altinn/altinn-authentication/issues/200
 
-18.09.23: Vi har nå beskrivelse av brukerproblemer, i et Word-dokument fra <br>
+<b>18.09.23:</b> Vi har nå beskrivelse av brukerproblemer, i et Word-dokument fra <br>
 Post Nord Straalfors (kommer her). Tilsvarende problemer er beskrevet fra Visma og Fiken.
 Oppdatering: Rune opplyser om at det skal finnes en YouTube video om Altinn fra Visma (se link under her nå). 
 
-15.09.23: En skjell-app ligger nå i repo under /frontend/.<br>
+<b>15.09.23:</b> En skjell-app ligger nå i repo under /frontend/.<br>
 App kan kjøres, men viser så langt bare en feilmeldings-side.
 
 <br>
