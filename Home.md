@@ -154,14 +154,12 @@ App kan kjøres, men viser så langt bare en feilmeldings-side.
 ### Skisse til plan
 Ligger nå i egen Wiki side (se høyre meny).<br>
 
-<br>
 
 ### Brukerbehov
 Ligger nå i egen Wiki side (se høyre meny).<br>
 
-<br><br>
 
-### Noen relevante linker:
+### Noen relevante linker til sentrale issues
 
 Ligger nå i egen Wiki side (se høyre meny).<br>
 
