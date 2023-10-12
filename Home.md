@@ -33,7 +33,7 @@ og LocalTest dotnet app.
 
 Dersom man nå har disse 4 prosessene kjørende, Vite server, BFF dotnet app, LocalTest dotnet app, og NginX "loadbalancer" Docker container, så vil man ennå få feilmeldinger fordi man må opprette en katalog AltinnPlatformLocal på den datamaskinen man arbeider på.
 
-Eksempel: For en bruker, torhol, som ligger på en Digdir PC på:
+PC Eksempel: For en bruker, torhol, som ligger på en Digdir PC på:
 > /c/Users/torhol
 
 Så kan man gå til /c/ og opprette katalogen med:
@@ -43,7 +43,7 @@ Eventuelt (se Mac eksempel under) kan man <br>
 sette en annen path til AltinnPlatformLocal i <br> 
 > /app-localtest/src/appsettings.json  
 
-I appsettings.json, I "LocalPlatformSettings" objektet,<br>
+I appsettings.json, i "LocalPlatformSettings" objektet,<br>
 må man også sette følgende 2 paths:<br>
 
 > "AppRepositoryBasePath": "C:/Users/torhol/repos/digdir"
