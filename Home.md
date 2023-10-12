@@ -93,7 +93,7 @@ er de samme (se oppdatering av 09.10.23 under her).
 
 <br>
 
-09.10:23: Dotnet app er nå under oppgradering (Cookie etc), så kjøringer p.t. <br>
+<b>09.10:23:</b> Dotnet app er nå under oppgradering (Cookie etc), så kjøringer p.t. <br>
 bør gå via React app på port 5173, altså de 5 sidene er:<br>
 
 1) En Oversiktsside: http://localhost:5173/authfront/ui/auth/overview <br>
