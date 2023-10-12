@@ -39,8 +39,9 @@ Eksempel: For en bruker, torhol, som ligger på en Digdir PC på:
 Så kan man gå til /c/ og opprette katalogen med:
 > mkdir AltinnPlatformLocal
 
-Eventuelt kan man sette path til AltinnPlatformLocal i <br> 
-> /app-localtest/src/appsettings.json  : <br>
+Eventuelt (se Mac eksempel under) kan man <br>
+sette en annen path til AltinnPlatformLocal i <br> 
+> /app-localtest/src/appsettings.json  
 
 I appsettings.json, I "LocalPlatformSettings" objektet,<br>
 må man også sette følgende 2 paths:<br>
