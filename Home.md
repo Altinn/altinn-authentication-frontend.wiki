@@ -28,8 +28,8 @@ Så gå til repo katalog /app-localtest/src/ (skal ha LocalTest.csproj) og kjør
 > dotnet run
 
 Det er Docker container "localtest-loadbalancer" som er sentral, og<br>
-som er en NginX server som skal kommunisere mellom vår BFF <br> 
-og LocalTest dotnet app fra app-localtest repo. 
+som er en NginX server som skal kommunisere mellom vår BFF dotnet app <br> 
+og LocalTest dotnet app. 
 
 Dersom man nå har disse 4 prosessene kjørende, Vite server, BFF dotnet app, LocalTest dotnet app, og NginX "loadbalancer" Docker container, så vil man ennå få feilmeldinger fordi man må opprette en katalog AltinnPlatformLocal på den datamaskinen man arbeider på.
 
