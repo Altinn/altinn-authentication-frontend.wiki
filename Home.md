@@ -10,7 +10,7 @@ Se også egen side for Planskisser, Brukerbehov og Relevante lenker til sentrale
 <br>
 
 
-Vi ønsker, i første omgang, å bygge en frontend, med tilhørende BFF, for autentiserings "ekte" backend,
+Vi ønsker, i første omgang, å bygge en frontend, med tilhørende BFF (backend-for-frontend), for autentiserings "ekte" backend (se eget repo altinn-authentication),
 på samme lest som [altinn-access-management-frontend](https://github.com/Altinn/altinn-access-management-frontend),
 og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdateringer om arbeidet her.<br>
 
