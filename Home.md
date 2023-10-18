@@ -18,7 +18,7 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 
 ### Oppdateringer om arbeidet: 
 
-<b>18.10.23:</b> Siden fredag 13.10.23 har vi hatt et POST API kall som laster opp et JWK sertifikat.<br>
+<b>18.10.23:</b> Siden fredag 13.10.23 har vi hatt et fungerende POST API kall som laster opp et JWK sertifikat.<br>
 Sertifikatfilen blir etter mottak i BFF, så langt, lagret i /wwwroot/ i BFF sub-repo.
 
 I dag har vi planlagt en utviding av POST kall til å legge ved ekstra informasjon, <br>
