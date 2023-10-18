@@ -25,6 +25,7 @@ I dag har vi planlagt en utviding av POST kall til å legge ved ekstra informasj
 dvs. feltene Navn og Beskrivelse fra MaskinportenPage siden: <br>
 http://local.altinn.cloud/authfront/ui/auth/maskinportenadm
 
+<br>
 <b>12.10.23:</b> For å få kjørt våre apper lokalt (http://local.altinn.cloud/), trenger man nå to ekstra <br>
 prosesser, en Docker NginX container, og en LocalTest dotnet app, kjørende fra <br> 
 nedlastet Altinn repo /app-localtest/
