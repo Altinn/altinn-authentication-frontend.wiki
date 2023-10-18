@@ -18,7 +18,14 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 
 ### Oppdateringer om arbeidet: 
 
-<b>12.10.23:</b> For å få kjørt våre apper lokalt, trenger man nå to ekstra <br>
+<b>18.10.23:</b> Siden fredag 13.10.23 har vi hatt et POST API kall som laster opp et JWK sertifikat.<br>
+Sertifikatfilen blir etter mottak i BFF, så langt, lagret i /wwwroot/ i BFF sub-repo.
+
+I dag har vi planlagt en utviding av POST kall til å legge ved ekstra informasjon, <br>
+dvs. feltene Navn og Beskrivelse fra MaskinportenPage siden: <br>
+http://local.altinn.cloud/authfront/ui/auth/maskinportenadm
+
+<b>12.10.23:</b> For å få kjørt våre apper lokalt (http://local.altinn.cloud/), trenger man nå to ekstra <br>
 prosesser, en Docker NginX container, og en LocalTest dotnet app, kjørende fra <br> 
 nedlastet Altinn repo /app-localtest/
 
