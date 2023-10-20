@@ -18,6 +18,10 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 
 ### Oppdateringer om arbeidet: 
 
+<b>20.10.23:</b> Sertifikatet, med Navn og Beskrivelse, pakket i et Form-objekt,<br>
+kan nå lastes opp til endepunktet /uploadjwkl <br>
+Filen blir så tilgjengelig i BFF sub-repo under /wwwroot katalogen.
+
 <b>18.10.23:</b> Siden fredag 13.10.23 har vi hatt et fungerende POST API kall som laster opp et JWK sertifikat.<br>
 Sertifikatfilen blir etter mottak i BFF, så langt, lagret i /wwwroot/ i BFF sub-repo.
 
