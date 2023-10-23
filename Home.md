@@ -21,6 +21,18 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 <b>23.10.23:</b> Sjefsarkitekt Rune har oppdatert ekstern dokumentasjon om SystemBruker-prosjektet.
 https://docs.altinn.studio/authentication/systemauthentication/
 
+Det er også oppdateringer i SystemUserObject i issue 232:
+```json
+{
+"systemIdentity" : "23435-234",
+"title": "Nytt regnskapsystem",
+"description": "Systemet som vi har kjøpt hos Visma. Kai og Guri vet alt om dette systemet.",
+"systemType": "Visma Skatt",
+"OwnedBy": "orgno:91235123"
+"ControlledBy": "orgno:92432454"
+"created": "2023-01-01"
+}
+```
 
 <b>20.10.23:</b> Sertifikatet, med Navn og Beskrivelse, pakket i et Form-objekt,<br>
 kan nå lastes opp til endepunktet /uploadjwk <br>
