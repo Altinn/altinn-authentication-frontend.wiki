@@ -34,9 +34,9 @@ Dette json-objektet under er oppdatert essens av SystemBruker (SystemUserObject)
 "systemIdentity" : "23435-.234",
 "title": "Nytt regnskapsystem",
 "description": "Systemet som vi har kjøpt hos Visma. Kai og Guri vet alt om dette systemet.",
-"systemType: "Visma Skatt",
+"systemType": "Visma Skatt",
 "OwnedBy": "orgno:91235123"
-"ControlledBy": "orgno:"92432454"
+"ControlledBy": "orgno:92432454"
 "created": "2023-01-01"
 }
 ```
