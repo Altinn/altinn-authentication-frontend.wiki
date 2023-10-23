@@ -18,6 +18,8 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 
 ### Oppdateringer om arbeidet: 
 
+<b>23.10.23:</b> Sjefsarkitekt Rune har oppdatert ekstern dokumentasjon om SystemBruker-prosjektet.
+
 <b>20.10.23:</b> Sertifikatet, med Navn og Beskrivelse, pakket i et Form-objekt,<br>
 kan nå lastes opp til endepunktet /uploadjwk <br>
 Filen blir så tilgjengelig i BFF sub-repo under /wwwroot katalogen.
