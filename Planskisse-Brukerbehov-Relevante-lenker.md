@@ -31,7 +31,7 @@ gjennom Altinn for å finne frem til rette innstillinger, kan man se på YouTube
 Dette json-objektet under er oppdatert essens av SystemBruker (SystemUserObject):
 ```json
 {
-"systemIdentity" : "23435-.234",
+"systemIdentity" : "23435-234",
 "title": "Nytt regnskapsystem",
 "description": "Systemet som vi har kjøpt hos Visma. Kai og Guri vet alt om dette systemet.",
 "systemType": "Visma Skatt",
