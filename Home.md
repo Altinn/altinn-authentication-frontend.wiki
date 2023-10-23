@@ -25,12 +25,12 @@ Det er også oppdateringer i SystemUserObject i
 [issue 232](https://github.com/Altinn/altinn-authentication/issues/232):<br>
 ```json
 {
-"systemIdentity" : "23435-234",
+"id" : "37ce1792-3b35-4d50-a07d-636017aa7dbd",
 "title": "Nytt regnskapsystem",
 "description": "Systemet som vi har kjøpt hos Visma. Kai og Guri vet alt om dette systemet.",
 "systemType": "Visma Skatt",
-"OwnedBy": "orgno:91235123"
-"ControlledBy": "orgno:92432454"
+"ownedBy": "orgno:91235123"
+"controlledBy": "orgno:92432454"
 "created": "2023-01-01"
 }
 ```
