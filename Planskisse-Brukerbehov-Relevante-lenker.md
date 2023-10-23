@@ -28,16 +28,16 @@ gjennom Altinn for å finne frem til rette innstillinger, kan man se på YouTube
 ### Her er noen relevante linker:
 
 [Ny maskin-maskin autentisering: nye avklaringer per 23. oktober: (issue 232)](https://github.com/Altinn/altinn-authentication/issues/232):<br>
-Nye skjema, nye sider, nye diagram, nye ideer>. Etter møter med Maskinporten m.m.<br>
-Dette json-objektet under er oppdatert essens av systemBruker:
+Dette json-objektet under er oppdatert essens av SystemBruker (SystemUserObject):
 ```json
 {
-"id": "12ffc244-e86e-4d7e-9016-cfd0c1ab8b6d",
-"Title": "Regnskapssystem Visma",
-"Description": "Dette er regnskapssystemet vi bruker. Det er knyttet til abonnementet for Visma. Tore har detaljer om lisens",
-"Client_id": "1d1e8d75-5dc4-4d42-b5a3-111741c8d1ea"
-"SystemTypeid": "null",
-"Created": "2023-12-24 : 18:30"
+"systemIdentity" : "23435-.234",
+"title": "Nytt regnskapsystem",
+"description": "Systemet som vi har kjøpt hos Visma. Kai og Guri vet alt om dette systemet.",
+"systemType: "Visma Skatt",
+"OwnedBy": "orgno:91235123"
+"ControlledBy": "orgno:"92432454"
+"created": "2023-01-01"
 }
 ```
 
