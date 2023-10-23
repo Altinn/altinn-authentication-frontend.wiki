@@ -21,7 +21,8 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 <b>23.10.23:</b> Sjefsarkitekt Rune har oppdatert ekstern dokumentasjon om SystemBruker-prosjektet.
 https://docs.altinn.studio/authentication/systemauthentication/
 
-Det er også oppdateringer i SystemUserObject i issue 232:
+Det er også oppdateringer i SystemUserObject i 
+[issue 232](https://github.com/Altinn/altinn-authentication/issues/232):<br>
 ```json
 {
 "systemIdentity" : "23435-234",
