@@ -21,6 +21,9 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 <b>25.10.23:</b> Simen har oppdatert BFF mock data DTO igjen, i tråd med diskusjoner på Refinement møte.<br>
 Se Swagger for form på nytt objekt. Issue-8 er også under oppdatering av detaljer.
 
+Frontend app har oppdatert Redux State og OverviewPage liste av SystemBrukere<br>
+for å reflektere endring i BFFs informasjonsflyt.
+
 <b>24.10.23:</b> Simen har oppdatert BFF mock data DTO, så SystemBrukerObjekter <br>
 reflekterer ny standard. Disse objektene blir nå lastet ned fra BFF til Redux State <br>
 og blir presentert i OverviewPage listen av SystemBrukere. Men det begynner å bli trangt der. 
