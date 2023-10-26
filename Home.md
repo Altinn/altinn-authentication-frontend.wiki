@@ -19,7 +19,9 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 ### Oppdateringer om arbeidet: 
 
 <b>25.10.23:</b> Simen har oppdatert BFF mock data DTO igjen, i tråd med diskusjoner på Refinement møte.<br>
-Se Swagger for form på nytt objekt. Issue-8 er også under oppdatering av detaljer.
+Se Swagger for form på nytt objekt. Issue-8 er også under oppdatering av detaljer, men det er ennå diskrepans 
+mellom de ulike objektene: se issue-8 DTO vs.  
+[issue 23](https://github.com/Altinn/altinn-authentication-frontend/issues/23):<br>
 
 Frontend app har fått oppdatert Redux State og OverviewPage liste av SystemBrukere<br>
 for å reflektere endring i BFFs informasjonsflyt.
