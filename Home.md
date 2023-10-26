@@ -17,6 +17,8 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 <br>
 
 ### Oppdateringer om arbeidet: 
+<b>26.10.23:</b> CreationPage sender nå Integrasjonsnavn, beskrivelse og selectedSystemType<br>
+til BFF, slik at man kan se den nye SystemBrukeren i oversikten på hovedsiden.<br>
 
 <b>25.10.23:</b> Simen har oppdatert BFF mock data DTO igjen, i tråd med diskusjoner på Refinement møte.<br>
 Se Swagger for form på nytt objekt. Issue-8 er også under oppdatering av detaljer, men det er ennå diskrepans 
