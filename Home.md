@@ -20,7 +20,13 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 <b>30.10.23:</b> Den første Cypress Ende-til-ende (E2E) testen er satt opp i rot /cypress/.
 Kjøring av Cypress tester forutsetter at man har Docker og de 3 appene kjørende.
 Så må man ha Cypress versjon v13.3.3 installert. En How-to beskrivelse skal
-lages i README /cypress/ katalogen, men kort:
+lages i README /cypress/ katalogen, men kort fortalt: 
+
+> cd cypress
+> npx cypress open
+
+Et Cypress vindu vil åpnes, og der skal man velge E2E Testing.
+Så velger man Electron browser, og kjører første test.
 
 
 <b>26.10.23:</b> CreationPage sender nå Integrasjonsnavn, beskrivelse og selectedSystemType<br>
