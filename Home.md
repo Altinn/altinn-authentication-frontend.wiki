@@ -34,7 +34,7 @@ og gå til http://local.altinn.cloud/authfront/ui/auth/overview
 
 Dersom dette ikke virker, skal kontroll test-filen <br>
 spec.cy.js <br>
-kunne kjøres som kontroll for Cypress runner.
+kunne kjøres som kontroll for Cypress runner (går til https://exampl.cypres.io )
 
 
 
