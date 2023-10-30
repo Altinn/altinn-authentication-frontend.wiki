@@ -20,7 +20,7 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 <b>30.10.23:</b> Den første Cypress Ende-til-ende (E2E) testen er satt opp i rot /cypress/.
 Kjøring av Cypress tester forutsetter at man har Docker og de 3 appene kjørende.
 Så må man ha Cypress versjon v13.3.3 installert. En How-to beskrivelse skal
-lages i README /cypress/ katalogen, men kort fortalt: 
+lages i README i /cypress/ katalogen, men kort fortalt: 
 
 > cd cypress <br>
 > npx cypress open
