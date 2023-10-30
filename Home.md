@@ -22,11 +22,20 @@ Kjøring av Cypress tester forutsetter at man har Docker og de 3 appene kjørend
 Så må man ha Cypress versjon v13.3.3 installert. En How-to beskrivelse skal
 lages i README /cypress/ katalogen, men kort fortalt: 
 
-> cd cypress
+> cd cypress <br>
 > npx cypress open
 
-Et Cypress vindu vil åpnes, og der skal man velge E2E Testing.
-Så velger man Electron browser, og kjører første test.
+Et Cypress vindu vil åpnes, og der skal man velge E2E Testing.<br>
+Så velger man Electron browser, og kjører første test ved å klikke på<br>
+test1.cy.js
+
+Da skal Cypress kunne logge inn via http://local.altinn.cloud/, <br>
+og gå til http://local.altinn.cloud/authfront/ui/auth/overview
+
+Dersom dette ikke virker, skal kontroll test-filen <br>
+spec.cy.js <br>
+kunne kjøres som kontroll for Cypress runner.
+
 
 
 <b>26.10.23:</b> CreationPage sender nå Integrasjonsnavn, beskrivelse og selectedSystemType<br>
