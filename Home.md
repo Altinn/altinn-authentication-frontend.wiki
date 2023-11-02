@@ -17,6 +17,13 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 <br>
 
 ### Oppdateringer om arbeidet: 
+<b>02.11.23:</b> Andre iteration av Cypress E2E tester innførte config og yarn scripts,<br>
+slik at slipper å bruke npx, og kan kjøre i interaktiv eller headless modus.
+
+> cd cypress <br>
+> yarn <br>
+> yarn cy_open
+
 <b>30.10.23:</b> Den første Cypress Ende-til-ende (E2E) testen er satt opp i rot /cypress/.
 Kjøring av Cypress tester forutsetter at man har Docker og de 3 appene kjørende.
 Så må man ha Cypress versjon v13.3.3 installert. En How-to beskrivelse skal
