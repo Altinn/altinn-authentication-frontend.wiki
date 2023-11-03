@@ -17,7 +17,7 @@ og gjenbruke en del funksjonalitet derifra. Vi legger ut regelmessige oppdaterin
 <br>
 
 ### Oppdateringer om arbeidet: 
-<b>02.11.23:</b> Andre iteration av Cypress E2E tester innførte config og yarn scripts,<br>
+<b>02.11.23:</b> Andre iterasjon av Cypress E2E tester innførte config og yarn scripts,<br>
 slik at slipper å bruke npx, og kan kjøre i interaktiv eller headless modus.
 
 > cd cypress <br>
