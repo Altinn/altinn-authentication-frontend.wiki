@@ -217,7 +217,9 @@ gitt at man har frontend app kjørende: se README her: <br>
 https://github.com/Altinn/altinn-authentication-frontend/blob/main/frontend/README.md
 
 
-<b>18.09.23:</b> Backend issue 200 : https://github.com/Altinn/altinn-authentication/issues/200
+<b>18.09.23:</b> Backend issue 200 : https://github.com/Altinn/altinn-authentication/issues/200 <br>
+Dette er et sentralt dokument som beskriver SystemBruker-konseptet fra bunnen av, med definisjoner av <br>
+endel andre begrep, og (tildels) diskusjon med store, ytre aktører som Skatt og NAV.
 
 <b>18.09.23:</b> Vi har nå beskrivelse av brukerproblemer, i et Word-dokument fra <br>
 Post Nord Straalfors (kommer her). Tilsvarende problemer er beskrevet fra Visma og Fiken.
