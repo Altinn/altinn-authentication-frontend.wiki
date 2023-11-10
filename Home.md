@@ -24,6 +24,9 @@ using an ubuntu-22.04 environment, can build our Frontend bundle. This is a pre-
 completing a full CI/CD pipeline. Also some Cypress component tests could be run successfully.<br>
 See Issue #1 for screenshots of build process and Cypress run.<br>
 https://github.com/Altinn/altinn-authentication-frontend/issues/1#issuecomment-1805778370 <br>
+<br>
+The run log can also be seen under the Actions tab: <br>
+https://github.com/Altinn/altinn-authentication-frontend/actions/workflows/frontend_build_and_cypress.yaml <br>
 The workflow is limited to be triggered by push to branch cypress8 in order to limit noise.
 
 <b>02.11.23:</b> Andre iterasjon av Cypress E2E tester innførte config og yarn scripts,<br>
