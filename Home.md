@@ -19,9 +19,9 @@ Vi legger ut regelmessige oppdateringer om arbeidet her.<br>
 <br>
 
 ### Oppdateringer om arbeidet: 
-<b>10.11.23:</b> Vår første utkast til CI pipeline demonstrerer at Github Runner<br>
+<b>10.11.23:</b> Vårt første utkast til CI pipeline viser at Github Runner<br>
 som bruker Ubuntu-22.04, kan bygge vår Frontend bundle. Dette er et nødvendig steg for <br>
-en fullstendig CI/CD pipeline til testmiljø. I tillegg var kjøring av Cypress komponenttester vellykket.<br>
+en fullstendig CI/CD pipeline til testmiljø. I tillegg var kjøring av Cypress komponent-tester vellykket.<br>
 Se Issue #1 for screenshots av byggeprosess og Cypress kjøring.<br>
 https://github.com/Altinn/altinn-authentication-frontend/issues/1#issuecomment-1805778370 <br>
 <br>
