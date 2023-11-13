@@ -19,15 +19,15 @@ Vi legger ut regelmessige oppdateringer om arbeidet her.<br>
 <br>
 
 ### Oppdateringer om arbeidet: 
-<b>10.11.23:</b> Our first experimental CI pipeline demonstrates that the Github Runner<br>
-using an ubuntu-22.04 environment, can build our Frontend bundle. This is a pre-requisite for <br>
-completing a full CI/CD pipeline. Also some Cypress component tests could be run successfully.<br>
-See Issue #1 for screenshots of build process and Cypress run.<br>
+<b>10.11.23:</b> Vår første utkast til CI pipeline demonstrerer at Github Runner<br>
+som bruker Ubuntu-22.04, kan bygge vår Frontend bundle. Dette er et nødvendig steg for <br>
+en fullstendig CI/CD pipeline til testmiljø. I tillegg var kjøring av Cypress komponenttester vellykket.<br>
+Se Issue #1 for screenshots av byggeprosess og Cypress kjøring.<br>
 https://github.com/Altinn/altinn-authentication-frontend/issues/1#issuecomment-1805778370 <br>
 <br>
-The run log can also be seen under the Actions tab: <br>
+Kjørelogg kan også sees under Actions tab: <br>
 https://github.com/Altinn/altinn-authentication-frontend/actions/workflows/frontend_build_and_cypress.yaml <br>
-The workflow is limited to be triggered by push to branch cypress8 in order to limit noise.
+Workflow er foreløpig begrenset til å bli startet av push til branch cypress8 for å begrense støy.
 
 <b>02.11.23:</b> Andre iterasjon av Cypress E2E tester innførte config og yarn scripts,<br>
 slik at slipper å bruke npx, og kan kjøre i interaktiv eller headless modus.
