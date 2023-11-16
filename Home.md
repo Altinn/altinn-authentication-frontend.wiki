@@ -21,6 +21,10 @@ Vår app kan nås her: http://local.altinn.cloud/ <br>
 <br>
 
 ### Oppdateringer om arbeidet: 
+<b>16.11.23:</b> Når man nå lager en ny SystemBruker så blir det vist en bekreftelse
+på opprettelse, som stammer fra ny POST API (se issue #8). Når man så trykker OK
+så blir man fraktet tilbake til Oversiktssiden der SystemBruker-listen er oppdatert.
+
 <b>10.11.23:</b> Vårt første utkast til CI pipeline viser at Github Runner<br>
 som bruker Ubuntu-22.04, kan bygge vår Frontend bundle. Dette er et nødvendig steg for <br>
 en fullstendig CI/CD pipeline til testmiljø. I tillegg var kjøring av Cypress komponent-tester vellykket.<br>
