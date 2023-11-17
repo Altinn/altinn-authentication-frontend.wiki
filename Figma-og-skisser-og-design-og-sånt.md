@@ -1,8 +1,8 @@
 # Figma skisser for SystemBruker-prosjektet
 
-Figma er et verktøy for design av software, 
-som kan brukes på mange forskjellige måter.
-Foreløpig bruker vi Figma på en enkel og praktisk måte.
+Figma er et verktøy for design av software, <br>
+som kan brukes på mange forskjellige måter. <br>
+Foreløpig bruker vi Figma på en enkel og praktisk måte. <br>
 
 Se f.eks. issue #90 som eksempel på bruk av skisser i en issue: <br>
 https://github.com/Altinn/altinn-authentication-frontend/issues/90
