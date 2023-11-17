@@ -21,6 +21,12 @@ Vår app kan nås her: http://local.altinn.cloud/ <br>
 <br>
 
 ### Oppdateringer om arbeidet: 
+
+<b>17.11.23:</b> Designskisser, og en egen wiki-side for sentral informasjon <br>
+angående design, brukerflyt etc ligger nå her: <br>
+https://github.com/Altinn/altinn-authentication-frontend/wiki/Figma-og-skisser-og-design-og-sånt
+
+
 <b>16.11.23:</b> Når man nå lager en ny SystemBruker så blir det vist en bekreftelse
 på opprettelse, som stammer fra ny POST API (se issue #8). Når man så trykker OK
 så blir man fraktet tilbake til Oversiktssiden der SystemBruker-listen er oppdatert.
