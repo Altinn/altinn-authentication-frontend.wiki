@@ -25,7 +25,7 @@ Vår app kan nås her: http://local.altinn.cloud/ <br>
 etter hardt arbeid fra Simen og Dhana.
 
 Intensjonen er at denne web-appen skal være et møtested. <br>
-Alle i teamet kan her hva som skjer, hva vi bygger sammen, <br>
+Alle i teamet kan her se hva som skjer, hva vi bygger sammen, <br>
 iterasjon på iterasjon.
 
 Spesielt for designere, og produkteier, så er nok slik praktisk tilgang <br>
