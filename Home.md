@@ -17,6 +17,7 @@ Vårt oppsett skal reflektere [altinn-access-management-frontend](https://github
 Vi legger ut regelmessige oppdateringer om arbeidet her.<br>
 
 Vår app kan nås her: http://local.altinn.cloud/ <br>
+(gitt du har det rette oppsettet, se under her).
 
 <br>
 
