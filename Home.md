@@ -36,9 +36,10 @@ Her er lenkene til de (foreløpig, men alt er foreløpig) tre brukerflytene:
 
 Brukerflyt #1: https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/overview
 
-Brukerflyt #2: https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/maskinportenadm
+Brukerflyt #2: https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/directconsent
 
-Brukerflyt #3: https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/directconsent
+Brukerflyt #3: https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/maskinportenadm
+
 
 Merk at vi bruker en billigløsning på Azure, så sideinnlasting er litt treg.<br>
 Men dette er jo dine og mine skattekroner, så det er for en god sak.
