@@ -24,11 +24,11 @@ Vår app kan nås her: http://local.altinn.cloud/ <br>
 <b>23.11.23:</b> Vår SystemBruker app er nå tilgjengelig på internett, <br>
 etter hardt arbeid fra Simen og Dhana.
 
-Intensjonen er at denne web-appen skal være et møtested. <br>
-Alle i teamet kan her se hva som skjer, hva vi bygger sammen, <br>
+Intensjonen er at denne web-appen skal være et møtested. 
+Alle i teamet kan her se hva som skjer, hva vi bygger sammen,
 iterasjon på iterasjon.
 
-Spesielt for designere, og produkteier, så er nok slik praktisk tilgang <br>
+Spesielt for designere, og produkteier, så er nok slik praktisk tilgang 
 til produktet vi bygger, verdifullt. Vi bygger en app, men også eierskap, sammen.
 
 Her er lenkene til de (foreløpig, men alt er foreløpig) tre brukerflytene:
