@@ -21,6 +21,27 @@ Vår app kan nås her: http://local.altinn.cloud/ <br>
 <br>
 
 ### Oppdateringer om arbeidet: 
+<b>23.11.23:</b> Vår SystemBruker app er nå tilgjengelig på internett, <br>
+etter hardt arbeid fra Simen og Dhana.
+
+Intensjonen er at denne web-appen skal være et møtested. <br>
+Alle i teamet kan her hva som har skjedd, hva vi bygger sammen, <br>
+iterasjon på iterasjon.
+
+Spesielt for designere, og produkteier, så er nok slik praktisk tilgang <br>
+til produktet vi bygger, verdifult. Vi bygger en app, men også eierskap, sammen.
+
+Her er lenkene til de (foreløpig, men alt er foreløpig) tre brukerflytene:
+
+Brukerflyt #1: https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/overview
+
+Brukerflyt #2: https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/maskinportenadm
+
+Brukerflyt #3: https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/directconsent
+
+Merk at vi bruker en billigløsning på Azure, så sideinnlasting er litt treg.<br>
+Men dette er jo dine og mine skattekroner, så det er for en god sak.
+
 
 <b>17.11.23:</b> Designskisser, og en egen wiki-side for sentral informasjon <br>
 angående design, brukerflyt etc ligger nå her: <br>
