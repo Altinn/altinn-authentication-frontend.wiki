@@ -277,7 +277,7 @@ App kan kjøres, men viser så langt bare en feilmeldings-side.
 
 
 <br>
-<b>Pre 15.09.23:</b> Endel diskusjoner med Rune angående repo oppsett, og Wiki tilgang.
+<b>Pre 15.09.23:</b> Endel diskusjoner med Rune & Torgeir angående repo oppsett, og Wiki tilgang.
 <br>
 
 ### Skisse til plan
