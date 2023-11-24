@@ -275,6 +275,9 @@ Oppdatering: Rune opplyser om at det skal finnes en YouTube video om Altinn fra 
 <b>15.09.23:</b> En skjell-app ligger nå i repo under /frontend/.<br>
 App kan kjøres, men viser så langt bare en feilmeldings-side.
 
+
+<br>
+<b>Pre 15.09.23:</b> Endel diskusjoner med Rune angående repo oppsett, og Wiki tilgang.
 <br>
 
 ### Skisse til plan
