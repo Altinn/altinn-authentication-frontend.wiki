@@ -22,6 +22,9 @@ Vår app kan nås her: http://local.altinn.cloud/ <br>
 <br>
 
 ### Oppdateringer om arbeidet: 
+<b>23.11.23:</b> Vår SystemBruker app har fått oppdatert OverviewPage <br>
+etter det Nye Designet av 24.11.23.
+
 <b>23.11.23:</b> Vår SystemBruker app er nå tilgjengelig på internett, <br>
 etter hardt arbeid fra Simen og Dhana.
 
