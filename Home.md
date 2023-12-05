@@ -23,7 +23,9 @@ Vår app kan nås her: http://local.altinn.cloud/ <br>
 
 ### Oppdateringer om arbeidet: 
 <b>23.11.23:</b> Vår SystemBruker app har fått oppdatert OverviewPage <br>
-etter det Nye Designet av 24.11.23.
+etter det Nye Designet av 24.11.23. Ny side er tilgjengelig i Azure app, <br>
+se lenke under, men merk at nettleser Edge (men ikke Safari og Chrome) måtte erstatte <br>
+språkfiler liggende i Cookie manuelt ("clear cookies" etc).
 
 <b>23.11.23:</b> Vår SystemBruker app er nå tilgjengelig på internett, <br>
 etter hardt arbeid fra Simen og Dhana.
