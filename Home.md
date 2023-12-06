@@ -22,6 +22,9 @@ Vår app kan nås her: http://local.altinn.cloud/ <br>
 <br>
 
 ### Oppdateringer om arbeidet: 
+<b>07.12.23:</b> En ny ConfirmationPage side er nå satt opp, men ikke ennå <br>
+inkorporert i brukerflyten funksjonelt. Siden kan nås på path: /authfront/ui/auth/confirmation
+
 <b>06.12.23:</b> Vår SystemBruker app har også fått oppdatert CreationPage <br>
 etter det Nye Designet av 24.11.23. De to nye sidene er tilgjengelig <br>
 i vår Azure app i vår første Nynorsk-versjon.
