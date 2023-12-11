@@ -14,3 +14,7 @@ De egentlige prosjekt-skissene, som endres ofte, ligger her (om du har tilgang):
 Her kommer oppdateringer om brukerflyt, og de ulike sidene i vår frontend app, <br>
 men etterhvert også de mer abstrakte designene (forhåpentligvis).
 
+<b>05.12.23</b> Mette (på Slack): Har reintegna Flyt1, og lagt det på et nytt ark, tenker at her skal alltid det sist oppdaterte på begge systembrukerflytane ligge: 
+
+https://www.figma.com/file/qWEscJDVrA2gDP6oTI4Dfm/Team-Tilgangsinfo?type=design&node-id=430%3A89436&mode=design&t=ZafXLXWyvlpfe56S-1 
+
