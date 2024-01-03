@@ -22,6 +22,10 @@ Vår app kan nås her: http://local.altinn.cloud/ <br>
 <br>
 
 ### Oppdateringer om arbeidet: 
+
+<b>03.01.24:</b> En ny iterasjon av DirectConsent siden ("Flyt-2") er nå ute i vår Azure app: <br>
+https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/directconsent
+
 <b>07.12.23:</b> En ny ConfirmationPage side er nå satt opp, og nå <br>
 inkorporert i brukerflyten funksjonelt. Siden kan nås i vår live Azure app: <br>
 https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/confirmation
