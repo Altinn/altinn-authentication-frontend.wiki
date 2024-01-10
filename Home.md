@@ -24,7 +24,7 @@ Vår app kan nås her: http://local.altinn.cloud/ <br>
 ### Oppdateringer om arbeidet: 
 
 <b>10.01.24:</b> Et nytt og forenklet API for CreationPage som fungerer med det nye designet av 24.11.23, er
- nå bygget både i frontend og backend, og kan sees i våre Azure app: <br>
+ nå bygget både i frontend og backend, og kan sees i vår Azure app: <br>
 https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/overview
 
 <b>03.01.24:</b> En ny iterasjon av DirectConsent siden ("Flyt-2") er nå ute i vår Azure app: <br>
