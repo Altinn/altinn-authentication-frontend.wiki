@@ -25,6 +25,10 @@ http://localhost:5006/swagger/index.html).
 
 ### Oppdateringer om arbeidet: 
 
+<b>11.01.24:</b> Vårt nye API returnerer nå en liste med inkluderte rettigheter, <br>
+som muliggjorde en ny RightsIncludedPage, som kan sees vår Azure app: <br>
+https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/overview
+
 <b>10.01.24:</b> Et nytt og forenklet API for CreationPage som fungerer med det nye designet av 24.11.23, er
  nå bygget både i frontend og backend, og kan sees i vår Azure app: <br>
 https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/overview
