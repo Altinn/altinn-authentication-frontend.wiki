@@ -17,7 +17,9 @@ Vårt oppsett skal reflektere [altinn-access-management-frontend](https://github
 Vi legger ut regelmessige oppdateringer om arbeidet her.<br>
 
 Vår app kan nås her: http://local.altinn.cloud/ <br>
-(gitt du har det rette "lokale" oppsettet, se under her).
+(gitt du har det rette "lokale" oppsettet, se under her, <br>
+men da er også Swagger API oversikt fra BFF tilgjengelig her: <br>
+http://localhost:5006/swagger/index.html).
 
 <br>
 
