@@ -68,7 +68,7 @@ Brukerflyt #2: https://authenticationfrontend.mangoflower-96d0829d.norwayeast.az
 Brukerflyt #3: https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/maskinportenadm
 
 
-Merk at vi bruker en billigløsning på Azure, så sideinnlasting er litt treg.<br>
+Merk at vi (foreløpig) bruker en billigløsning på Azure, så sideinnlasting er litt treg.<br>
 Men dette er jo dine og mine skattekroner, så det er for en god sak.
 
 Her er en forenklet (og annotert) skisse av vår Azure Container App,
