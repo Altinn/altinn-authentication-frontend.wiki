@@ -71,6 +71,12 @@ Brukerflyt #3: https://authenticationfrontend.mangoflower-96d0829d.norwayeast.az
 Merk at vi bruker en billigløsning på Azure, så sideinnlasting er litt treg.<br>
 Men dette er jo dine og mine skattekroner, så det er for en god sak.
 
+Her er en forenklet (og annotert) skisse av vår Azure Container App,
+og relasjoner med Digdir Kubernetes cluster m.m.m.
+
+<img width="709" alt="AuthFront_AzureContainerApp_i_DigdirClusterContext_screenshot_edit1_110124" src="https://github.com/Altinn/altinn-authentication-frontend/assets/94476391/45315bf7-d0a8-4345-9f35-0bd319ed71d6">
+
+
 
 <b>17.11.23:</b> Designskisser, og en egen wiki-side for sentral informasjon <br>
 angående design, brukerflyt etc ligger nå her: <br>
