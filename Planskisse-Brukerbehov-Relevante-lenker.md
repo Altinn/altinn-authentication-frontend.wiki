@@ -8,6 +8,12 @@ Her er en skisse av arkitektur fra Altinn Docs: <br>
 https://[docs.altinn.studio/technology/architecture/components/infrastructure/altinn.infrastructure.drawio.svg](https://docs.altinn.studio/technology/architecture/components/infrastructure/altinn.infrastructure.drawio.svg)
 
 <br>
+Her er en forenklet (og annotere) skisse som viser vår Azure Container App <br>
+og litt av Digdir Kubernetes cluster.
+
+<img width="709" alt="AuthFront_AzureContainerApp_i_DigdirClusterContext_screenshot_edit1_110124" src="https://github.com/Altinn/altinn-authentication-frontend/assets/94476391/e9aed0e8-8a38-4917-ad53-81b11902bafc">
+
+
 
 ### Brukerbehov
 En hovedutfordring er å gjøre tilgang så enkel og innbydende at kunder (av e.g. Visma) ikke faller av.<br>
