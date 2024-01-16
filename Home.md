@@ -27,7 +27,7 @@ http://localhost:5006/swagger/index.html).
 
 <b>12.01.24:</b> Det nye rights-API muliggjorde å fylle rettigheters-array inn i SystemBruker-array (se OverviewPage).<br>
 CreationPage har nå også HelpText på korrekt sted i mobil-view. <br>
-For det tredje, DirectConsentPage skaper nå en SystemBruker i OverviewPage etter at godkjenn knapp trykket. <br>
+For det tredje, DirectConsentPage oppretter nå en SystemBruker i OverviewPage etter at godkjenn knapp trykket. <br>
 Disse tre nye tingene kan sees i vår Azure app: <br>
 https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/overview
 
