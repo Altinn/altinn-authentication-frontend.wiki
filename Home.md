@@ -25,7 +25,7 @@ http://localhost:5006/swagger/index.html).
 
 ### Oppdateringer om arbeidet: 
 
-16.01.24: Rettigheter i OverviewPage kan nå åpnes,<br>
+<b>16.01.24:</b> Rettigheter i OverviewPage kan nå åpnes,<br>
 og konkrete handlinger ("actions", som Lese, Skrive, Signere etc) er listet<br>
 med Designsystemets Tags (blå for autorisert, rødt for ikke-autorisert).<br>
 https://authenticationfrontend.mangoflower-96d0829d.norwayeast.azurecontainerapps.io/authfront/ui/auth/overview
